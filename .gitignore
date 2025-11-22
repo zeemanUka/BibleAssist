@@ -1,0 +1,118 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+env.bak/
+
+# Distribution / packaging
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff
+instance/
+.webassets-cache
+
+# Scrapy stuff
+.scrapy
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoint
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# mypy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Pydantic, Ruff, etc.
+.ruff_cache/
+.pdm-python
+
+# Cached / generated files
+*.log
+*.pot
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# dotenv
+*.env
+*.env.*
+!.env.example
+
+# Local settings
+settings_local.py
+
+# Poetry
+.poetry/
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# Pyenv
+.python-version
+
+# Logs
+logs/
+*.log
